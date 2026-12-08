@@ -1,5 +1,11 @@
-# MGS SUPORTE ULTRAWIDE
-These steps modify certain code in the file to enable support for Ultrawide.
+# MGS ULTRAWIDE SUPPORT
+These steps modify certain code in the file to enable support for Ultrawide. Solution by: https://steamcommunity.com/id/ROCK-ON-LAW
+
+To access the game executable, simply go to this directory:
+
+```bash
+C:\SteamLibrary\steamapps\common\MGS_TPP\**mgsvtpp.exe**
+```
 
 **Step 1.** Open the hex editor and drag mgsvtpp.exe into it (or open with file -> open file)
 
