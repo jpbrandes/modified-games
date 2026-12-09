@@ -1,5 +1,8 @@
 # MGS ULTRAWIDE SUPPORT
-These steps modify certain code in the file to enable support for Ultrawide. Solution by: https://steamcommunity.com/id/ROCK-ON-LAW
+These steps modify certain code in the file to enable support for Ultrawide. 
+
+- Solution by: https://steamcommunity.com/id/ROCK-ON-LAW
+- Post: https://steamcommunity.com/app/287700/discussions/0/5586172045664187890/
 
 To access the game executable, simply go to this directory:
 
