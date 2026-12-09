@@ -6,5 +6,8 @@ Folder containing info about the game Metal Gear Solid 5: The Phantom Pain.
 - Ultrawide solution made by: https://steamcommunity.com/id/ROCK-ON-LAW
 
 ## counter-strike
-Folder containg an autoexec for personal use.
+Folder containing an autoexec for personal use.
 - Autoexec made by: https://steamcommunity.com/id/zdaanyt
+
+## left4dead2
+Folder containing an autoexec for personal use.
