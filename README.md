@@ -1,5 +1,5 @@
 # Modified-games
-This repository contains some useful modifications for certain games. These changes are for personal use and are intended to improve the user experience.
+This repository contains personal, non-commercial game modifications created strictly for educational and personal use. I am not affiliated with, endorsed by, or connected to the original game developers or publishers. No original copyrighted game assets or binaries are included in this project.
 
 ## mgs-tpp
 Folder containing info about the game Metal Gear Solid 5: The Phantom Pain.
@@ -12,3 +12,11 @@ Folder containing an autoexec for personal use.
 
 ## left4dead2
 Folder containing an autoexec for personal use.
+
+## project-zomboid
+Containg a modified json file for the game use more RAM for performance.
+
+The original file is located in:
+- `C:\SteamLibrary\steamapps\common\ProjectZomboid`
+
+Now all you have to do is replace the original file with the one from the repository or simply modify the value yourself.
